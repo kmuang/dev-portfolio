@@ -180,11 +180,11 @@ const projects = [
     ]
   },
   {
-    "title": "DC Workflow",
-    "image": "img/dc-workflow.jpg",
-    "alt": "DC Workflow project preview",
-    "liveUrl": "https://dc-workflow.vercel.app/",
-    "codeUrl": "https://vercel.com/kmuangs-projects/dc-workflow",
+    "title": "mLinux",
+    "image": "img/mlinux.png",
+    "alt": "mLinux project preview",
+    "liveUrl": "https://mlinux.vercel.app/",
+    "codeUrl": "https://github.com/kmuang/mlinux",
     "tags": [
       "React",
       "JavaScript",
@@ -220,7 +220,7 @@ const projectDescriptions = {
   "ByteFolio": "A TypeScript portfolio with a responsive project showcase.",
   "Data Generator": "A utility for generating sample data for testing and development.",
   "SWE Internal Login": "An internal workspace UI for registration, login, and task management.",
-  "DC Workflow": "A data center fabric monitor for rack probes, link loss, and repair steps.",
+  "mLinux": "A realistic Linux terminal for investigating datacenter incidents and troubleshooting production hosts.",
   "Music Player": "A simple music player with track selection and playback controls."
 };
 
@@ -241,7 +241,7 @@ const projectSummaries = {
   "Data Generator": "Utility for generating sample data for testing and development.",
   "ByteFolio": "TypeScript portfolio with a responsive project showcase.",
   "SWE Internal Login": "Registration, login, and task-management screens.",
-  "DC Workflow": "Fabric monitor for rack probes, link loss, and repairs.",
+  "mLinux": "Linux terminal for datacenter incident troubleshooting.",
   "Music Player": "Simple music player with track selection and playback controls."
 };
 
@@ -253,7 +253,7 @@ projects.forEach(project => {
 const featuredProjectTitles = [
     "SWE Internal Login",
     "ByteFolio",
-    "DC Workflow",
+    "mLinux",
     "ZPresent | Apparel Brand"
 ];
 
