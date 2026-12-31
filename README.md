@@ -4,36 +4,24 @@ A fast, fully responsive personal portfolio built with vanilla HTML, CSS, and Ja
 
 **Live site →** [kmuang.github.io](https://kmuang.github.io/)
 
----
-
-## Preview
-
-![Portfolio — full page](screenshots/page.png)
-
----
-
 ## Sections
 
 ### Hero
 Introduces Khup Muang with a headline, short bio, and an autoplay video clip alongside the profile photo.
-
-![Hero section](screenshots/home.png)
 
 ### Skills Marquee
 An infinite horizontal marquee of 24 technology logos (HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Python, Java, MongoDB, MySQL, PostgreSQL, Docker, AWS, Azure, Firebase, and more).
 
 ### Projects
 A responsive CSS grid of 18 projects. Featured cards are highlighted with a green badge and include a short description. Every card shows:
-- Project screenshot with hover overlay links (View Project · View Code)
+- Project preview with hover overlay links (View Project · View Code)
 - Title and one-line description
 - Tech-stack icons
 
-![Projects section](screenshots/projects.png)
+Featured projects include [mLinux](https://mlinux.vercel.app/), a simulated Linux terminal for investigating datacenter incidents. [View the source on GitHub](https://github.com/kmuang/mlinux).
 
 ### Contact
 A two-column layout with a copy invite and a Formspree-powered contact form (name, email, message). Submission state is handled client-side with success/error feedback.
-
-![Contact section](screenshots/contact.png)
 
 ---
 
@@ -69,8 +57,7 @@ kmuang/
 ├── style.css               # All styles (custom properties, responsive breakpoints)
 ├── script.js               # Project data, card rendering, modal, theme, marquee
 ├── manifest.webmanifest    # PWA manifest
-├── img/                    # Profile photo, video, project screenshots, icons
-└── screenshots/            # README preview images
+└── img/                    # Profile photo, video, project previews, icons
 ```
 
 ---
